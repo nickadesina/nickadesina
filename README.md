@@ -1,4 +1,4 @@
-### Hey, it's Nick
+### Hey, I'm Nick
 
 I studied Stats and CS at Berkeley. I'm interested in RL, market design, and geopolitics.
 
@@ -19,4 +19,4 @@ Before, I was early at Eragon](https://eragon.ai), a16z Speedrun 005. Before tha
 
 #### Find me
 
-[Website](https://nickadesina.github.io) · · [Email](mailto:nickadesina@berkeley.edu)
+[Website](https://nickadesina.github.io) · [Email](mailto:nickadesina@berkeley.edu)
